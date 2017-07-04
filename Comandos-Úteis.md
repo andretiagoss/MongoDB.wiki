@@ -1,4 +1,4 @@
-A seguir alguns comandos uteis que podem ser executados no prompt de comando do Windows ou RoboMongo.
+A seguir alguns comandos uteis que podem ser executados no prompt de comando do Windows ou no Robomongo.
 
 **Comandos uteis do MongoDB via prompt de comando:**
 * Criação de banco de dados: use dbCursoMongoDb
