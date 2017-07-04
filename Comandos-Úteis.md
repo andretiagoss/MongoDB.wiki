@@ -1,6 +1,6 @@
 A seguir alguns comandos uteis que podem ser executados no prompt de comando do Windows ou no Robomongo.
 
-**Comandos uteis do MongoDB via prompt de comando:**
+**Comandos uteis do banco de dados:**
 * Criação de banco de dados: use dbCursoMongoDb
 * Lista banco de dados existentes: show dbs
 * Informar o banco de dados logado: db
