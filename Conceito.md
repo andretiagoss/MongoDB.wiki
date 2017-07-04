@@ -1,4 +1,4 @@
-**O que é o mongoDB?**
+**O que é o MongoDB?**
 
 É um banco de dados orientado a documentos, sem schema, feito em C++, multiplataforma e indicado para grandes volumes de dados (big data).
 
