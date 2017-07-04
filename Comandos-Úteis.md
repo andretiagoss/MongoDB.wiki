@@ -5,7 +5,7 @@ A seguir alguns comandos uteis que podem ser executados no prompt de comando do 
 * Lista banco de dados existentes: show dbs
 * Informar o banco de dados logado: db
 
-**Consultas de documentos: **
+**Consultas de documentos:**
 * db.colecao1.find() //Retorna todos os documentos completos
 * db.colecao1.find().pretty() //Retorna em formato json
 * db.colecao1.findOne() //Retorna apenas um documento**
